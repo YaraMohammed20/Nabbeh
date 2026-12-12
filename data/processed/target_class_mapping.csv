@@ -1,0 +1,13 @@
+target_sound,fsd50k_class,samples,status
+Emergency Alarm,Alarm,1864,Available - Needs Verification
+Emergency Siren,Siren,132,Available - Needs Verification
+Fire Alarm,Fire,509,Available - Needs Verification
+Car Horn,Vehicle_horn_and_car_horn_and_honking,183,Available - Needs Verification
+Doorbell,Doorbell,144,Available - Needs Verification
+Door Knock,Knock,373,Available - Needs Verification
+Baby Crying,Crying_and_sobbing,151,Available - Needs Verification
+Human Calling,Shout,393,Available - Needs Verification
+Human Calling,Speech,2254,Available - Needs Verification
+Glass Breaking,Glass,1241,Available - Needs Verification
+Dog Barking,Bark,536,Available - Needs Verification
+Dog Barking,Dog,930,Available - Needs Verification
