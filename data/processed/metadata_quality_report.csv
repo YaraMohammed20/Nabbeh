@@ -1,0 +1,5 @@
+Dataset,Rows,Columns,Missing Values,Duplicate Rows,Duplicate IDs
+Class Info,200,4,0,0,0
+Dev Metadata,40966,6,0,0,0
+Eval Metadata,10231,6,0,0,0
+Ratings,51197,357,18166647,Not evaluated,0

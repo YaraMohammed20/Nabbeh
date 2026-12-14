@@ -1,0 +1,15 @@
+class_name,example,verification
+Alarm,4,6
+Bark,2,5
+Child_speech_and_kid_speaking,2,7
+Crying_and_sobbing,2,7
+Dog,2,8
+Doorbell,3,6
+Explosion,3,3
+Fire,3,7
+Glass,4,4
+Knock,2,7
+Screaming,2,6
+Shout,2,2
+Siren,2,7
+Vehicle_horn_and_car_horn_and_honking,2,7

@@ -1,0 +1,18 @@
+{
+    "project": "NABBEH",
+    "dataset": "FSD50K",
+    "selected_target_classes": 21,
+    "unique_target_sounds": 10,
+    "mapping_rows": 12,
+    "unique_mapped_classes": 12,
+    "target_audio_records": 1742,
+    "target_audio_dev_records": 1483,
+    "target_audio_eval_records": 259,
+    "unique_audio_files": 1742,
+    "example_records": 117,
+    "example_samples": 35,
+    "verification_samples": 82,
+    "mapping_status": "Available - Needs Verification",
+    "missing_metadata_values": 0,
+    "duplicate_metadata_rows": 0
+}

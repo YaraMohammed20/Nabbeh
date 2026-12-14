@@ -1,0 +1,16 @@
+Metric,Value
+Project,NABBEH
+Dataset,FSD50K
+Total Classes,200
+Total Dev Clips,40966
+Total Eval Clips,10231
+Total Audio Clips,51197
+Total Unique Tags,20793
+Total Tag Assignments,385933
+Average Tags Per Clip,7.54
+Total Class Examples,469
+Total Verification Examples,969
+Total Rating Classes,356
+Total Individual Ratings,135671
+Dev Missing Values,0
+Eval Missing Values,0

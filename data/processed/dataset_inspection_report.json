@@ -1,0 +1,15 @@
+{
+    "project": "NABBEH",
+    "dataset": "FSD50K",
+    "dev_recordings": 40966,
+    "eval_recordings": 10231,
+    "total_recordings": 51197,
+    "vocabulary_rows": 200,
+    "unique_classes": 200,
+    "dev_missing_cells": 0,
+    "eval_missing_cells": 0,
+    "vocabulary_missing_cells": 0,
+    "dev_duplicates": 0,
+    "eval_duplicates": 0,
+    "vocabulary_duplicates": 0
+}

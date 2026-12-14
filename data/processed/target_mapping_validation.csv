@@ -1,0 +1,13 @@
+fsd50k_class,exists_in_selected_classes
+Alarm,True
+Bark,True
+Crying_and_sobbing,True
+Dog,True
+Doorbell,True
+Fire,True
+Glass,True
+Knock,True
+Shout,True
+Siren,True
+Speech,True
+Vehicle_horn_and_car_horn_and_honking,True
