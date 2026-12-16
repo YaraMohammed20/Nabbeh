@@ -1,0 +1,2 @@
+sample_rate,channels,format,subtype,valid,recording_count
+44100,1,WAV,PCM_16,True,1409

@@ -1,0 +1,11 @@
+target_sound,recording_count,sample_rate_values,channel_values,format_values,subtype_values,valid_recordings
+Baby Crying,56,1,1,1,1,56
+Car Horn,183,1,1,1,1,183
+Dog Barking,217,1,1,1,1,217
+Door Knock,175,1,1,1,1,175
+Doorbell,60,1,1,1,1,60
+Emergency Alarm,247,1,1,1,1,247
+Emergency Siren,49,1,1,1,1,49
+Fire Alarm,14,1,1,1,1,14
+Glass Breaking,375,1,1,1,1,375
+Human Calling,33,1,1,1,1,33

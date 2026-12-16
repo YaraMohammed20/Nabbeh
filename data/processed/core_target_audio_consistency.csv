@@ -1,0 +1,11 @@
+target_sound,recording_count,unique_sample_rates,recordings_at_44100_hz,unique_channel_counts,valid_recordings,mean_duration,median_duration,duration_std,min_duration,max_duration,sample_rate_consistent
+Baby Crying,56,1,56,1,56,11.54,8.36,8.51,0.58,29.94,True
+Car Horn,183,1,183,1,183,8.42,4.91,7.96,0.36,30.0,True
+Dog Barking,217,1,217,1,217,7.39,3.64,8.07,0.3,30.0,True
+Door Knock,175,1,175,1,175,6.35,3.1,6.52,0.66,27.89,True
+Doorbell,60,1,60,1,60,7.98,5.02,7.09,0.3,27.61,True
+Emergency Alarm,247,1,247,1,247,7.5,5.0,6.95,0.36,28.02,True
+Emergency Siren,49,1,49,1,49,14.45,15.51,6.96,0.71,30.0,True
+Fire Alarm,14,1,14,1,14,9.68,9.19,6.88,0.99,28.7,True
+Glass Breaking,375,1,375,1,375,3.88,2.18,4.61,0.31,27.74,True
+Human Calling,33,1,33,1,33,6.2,2.74,6.35,0.36,22.25,True

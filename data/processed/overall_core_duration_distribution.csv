@@ -1,0 +1,4 @@
+duration_category,recording_count,percentage
+Short (<= 3 sec),624,44.29
+Medium (3-10 sec),422,29.95
+Long (> 10 sec),363,25.76

@@ -1,0 +1,11 @@
+target_sound,Short (<= 3 sec),Medium (3-10 sec),Long (> 10 sec),total_recordings,Short (<= 3 sec)_percentage,Medium (3-10 sec)_percentage,Long (> 10 sec)_percentage
+Baby Crying,6,24,26,56,10.71,42.86,46.43
+Car Horn,65,59,59,183,35.52,32.24,32.24
+Dog Barking,102,48,67,217,47.0,22.12,30.88
+Door Knock,83,49,43,175,47.43,28.0,24.57
+Doorbell,16,27,17,60,26.67,45.0,28.33
+Emergency Alarm,88,91,68,247,35.63,36.84,27.53
+Emergency Siren,4,10,35,49,8.16,20.41,71.43
+Fire Alarm,3,5,6,14,21.43,35.71,42.86
+Glass Breaking,238,104,33,375,63.47,27.73,8.8
+Human Calling,19,5,9,33,57.58,15.15,27.27
